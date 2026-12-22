@@ -9,7 +9,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>TeamCitySharp.IntegrationTests</RootNamespace>
     <AssemblyName>TeamCitySharp.IntegrationTests</AssemblyName>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <FileAlignment>512</FileAlignment>
     <TargetFrameworkProfile />
     <NuGetPackageImportStamp>
@@ -50,6 +50,8 @@
     <PackageReference Include="NUnit3TestAdapter" Version="6.3.1" />
     <PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.15" />
     <PackageReference Include="WireMock.Net" Version="2.35.0" />
+    <!-- Override vulnerable transitive dependency -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
   </ItemGroup>
   <ItemGroup>
     <None Update="appsettings.json">

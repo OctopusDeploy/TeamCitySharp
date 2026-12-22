@@ -100,5 +100,10 @@ class Build : NukeBuild
     /// - JetBrains Rider            https://nuke.build/rider
     /// - Microsoft VisualStudio     https://nuke.build/visualstudio
     /// - Microsoft VSCode           https://nuke.build/vscode
-    public static int Main() => Execute<Build>(x => x.Pack);
+    public static int Main()
+    {
+        // Octopus.OctoVersion.Tool ships no net11.0 build, so let its net10.0 build run on the .NET 11 runtime.
+        Environment.SetEnvironmentVariable("DOTNET_ROLL_FORWARD", "Major");
+        return Execute<Build>(x => x.Pack);
+    }
 }
