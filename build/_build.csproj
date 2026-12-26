@@ -13,7 +13,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Octopus.Nuke.Common" Version="11.0.547" />
+    <PackageReference Include="Octopus.Nuke.Common" Version="11.0.549" />
   </ItemGroup>
 
   <ItemGroup>
